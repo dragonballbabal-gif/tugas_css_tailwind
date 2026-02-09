@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata - M.Iqbal Al Ghaits</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        maroon: {
+                            50: '#fdf2f4',
+                            100: '#fce7eb',
+                            200: '#f9d0d9',
+                            300: '#f4a8b8',
+                            400: '#ed7591',
+                            500: '#e1466d',
+                            600: '#cc2955',
+                            700: '#800020',
+                            800: '#6b001a',
+                            900: '#5a0016',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.5;
+            }
+        }
+        
+        .animate-fadeInUp {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .animate-pulse-slow {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        
+        .delay-1 {
+            animation-delay: 0.2s;
+            opacity: 0;
+        }
+        
+        .delay-2 {
+            animation-delay: 0.4s;
+            opacity: 0;
+        }
+        
+        .delay-3 {
+            animation-delay: 0.6s;
+            opacity: 0;
+        }
+        
+        .delay-4 {
+            animation-delay: 0.8s;
+            opacity: 0;
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .skill-bar {
+            height: 8px;
+            background: #f3f4f6;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .skill-progress {
+            height: 100%;
+            background: linear-gradient(90deg, #800020, #cc2955);
+            border-radius: 10px;
+            transition: width 1s ease-out;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-maroon-700 via-maroon-800 to-gray-900 min-h-screen flex items-center justify-center p-4">
+    <div class="container max-w-4xl mx-auto">
+        <!-- Main Card -->
+        <div class="bg-white rounded-3xl shadow-2xl overflow-hidden animate-fadeInUp">
+            <!-- Header Section dengan Pattern -->
+            <div class="bg-gradient-to-r from-maroon-700 to-maroon-600 p-8 relative overflow-hidden">
+                <div class="absolute inset-0 opacity-10">
+                    <div class="absolute transform rotate-45 -left-10 -top-10 w-40 h-40 bg-white rounded-full"></div>
+                    <div class="absolute transform rotate-12 right-10 top-20 w-32 h-32 bg-white rounded-full"></div>
+                    <div class="absolute transform -rotate-45 left-1/2 -bottom-10 w-48 h-48 bg-white rounded-full"></div>
+                </div>
+                
+                <div class="relative z-10 text-center">
+                    <!-- Foto Profil -->
+                    <div class="inline-block mb-6">
+                        <img src="https://i.pinimg.com/736x/29/40/83/2940831a0cd5dafc72e59bc7aff7da25.jpg" 
+                             alt="M.Iqbal Al Ghaits" 
+                             class="profile-img rounded-full animate-float">
+                    </div>
+                    
+                    <!-- Nama -->
+                    <h1 class="text-4xl font-bold text-white mb-2">M.Iqbal Al Ghaits</h1>
+                    <div class="inline-block bg-white/20 backdrop-blur-sm px-6 py-2 rounded-full">
+                        <p class="text-white font-semibold">Rekayasa Perangkat Lunak</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Body Section -->
+            <div class="p-8 md:p-12">
+                <!-- Info Cards Grid -->
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <!-- Card Kelas -->
+                    <div class="bg-gradient-to-br from-maroon-50 to-white border-2 border-maroon-200 rounded-2xl p-6 hover:shadow-lg transition-all duration-300 animate-fadeInUp delay-1">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-maroon-700 p-3 rounded-xl">
+                                <i class="fas fa-graduation-cap text-white text-xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="text-maroon-800 font-semibold text-sm mb-1">Kelas</h3>
+                                <p class="text-gray-800 font-bold text-lg">XI RPL 2</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Card Sekolah -->
+                    <div class="bg-gradient-to-br from-maroon-50 to-white border-2 border-maroon-200 rounded-2xl p-6 hover:shadow-lg transition-all duration-300 animate-fadeInUp delay-1">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-maroon-700 p-3 rounded-xl">
+                                <i class="fas fa-school text-white text-xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="text-maroon-800 font-semibold text-sm mb-1">Sekolah</h3>
+                                <p class="text-gray-800 font-bold text-lg">SMK Telkom Lampung</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Card Tanggal Lahir -->
+                    <div class="bg-gradient-to-br from-maroon-50 to-white border-2 border-maroon-200 rounded-2xl p-6 hover:shadow-lg transition-all duration-300 animate-fadeInUp delay-1">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-maroon-700 p-3 rounded-xl">
+                                <i class="fas fa-birthday-cake text-white text-xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="text-maroon-800 font-semibold text-sm mb-1">Tanggal Lahir</h3>
+                                <p class="text-gray-800 font-bold text-lg">04 Februari 2009</p>
+                                <p class="text-gray-600 text-sm mt-1">17 Tahun</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Card Hobi -->
+                    <div class="bg-gradient-to-br from-maroon-50 to-white border-2 border-maroon-200 rounded-2xl p-6 hover:shadow-lg transition-all duration-300 animate-fadeInUp delay-1">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-maroon-700 p-3 rounded-xl">
+                                <i class="fas fa-heart text-white text-xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="text-maroon-800 font-semibold text-sm mb-1">Hobi</h3>
+                                <div class="flex flex-wrap gap-2 mt-2">
+                                    <span class="bg-maroon-600 text-white text-xs px-3 py-1 rounded-full">Coding</span>
+                                    <span class="bg-maroon-600 text-white text-xs px-3 py-1 rounded-full">Gaming</span>
+                                    <span class="bg-maroon-600 text-white text-xs px-3 py-1 rounded-full">Menonton Film</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Jurusan Section -->
+                <div class="bg-gradient-to-r from-maroon-700 to-maroon-600 rounded-2xl p-6 mb-8 animate-fadeInUp delay-2">
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-white/20 p-4 rounded-xl backdrop-blur-sm">
+                            <i class="fas fa-code text-white text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white/80 font-semibold text-sm mb-1">Jurusan</h3>
+                            <p class="text-white font-bold text-xl">Rekayasa Perangkat Lunak</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tentang Saya Section -->
+                <div class="bg-gradient-to-br from-gray-50 to-white border-2 border-maroon-100 rounded-2xl p-8 mb-8 animate-fadeInUp delay-2">
+                    <h2 class="text-2xl font-bold text-maroon-800 mb-4 flex items-center">
+                        <i class="fas fa-user-circle mr-3 text-maroon-600"></i>
+                        Tentang Saya
+                    </h2>
+                    <p class="text-gray-700 leading-relaxed text-justify">
+                       Saya adalah siswa SMK Telkom yang memiliki minat di bidang teknologi. Selama menempuh pendidikan, saya mempelajari dasar-dasar jaringan, pemrograman, dan sistem komputer. Saya terbiasa bekerja secara disiplin, bertanggung jawab, serta mampu bekerja secara mandiri maupun dalam tim. Saya juga memiliki semangat belajar yang tinggi untuk terus mengembangkan keterampilan dan pengetahuan di bidang teknologi.
+                    </p>
+                    
+                    <!-- Stats Cards -->
+                    <div class="grid grid-cols-3 gap-4 mt-6">
+                        <div class="bg-white border border-maroon-200 rounded-xl p-4 text-center hover:shadow-md transition-shadow">
+                            <div class="text-3xl font-bold text-maroon-700">17</div>
+                            <div class="text-sm text-gray-600 mt-1">Tahun</div>
+                        </div>
+                        <div class="bg-white border border-maroon-200 rounded-xl p-4 text-center hover:shadow-md transition-shadow">
+                            <div class="text-3xl font-bold text-maroon-700">XI</div>
+                            <div class="text-sm text-gray-600 mt-1">Kelas</div>
+                        </div>
+                        <div class="bg-white border border-maroon-200 rounded-xl p-4 text-center hover:shadow-md transition-shadow">
+                            <div class="text-3xl font-bold text-maroon-700">RPL</div>
+                            <div class="text-sm text-gray-600 mt-1">Jurusan</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Skills Section -->
+                <div class="bg-white border-2 border-maroon-100 rounded-2xl p-8 mb-8 animate-fadeInUp delay-3">
+                    <h2 class="text-2xl font-bold text-maroon-800 mb-6 flex items-center">
+                        <i class="fas fa-gamepad mr-3 text-maroon-600"></i>
+                        Keahlian Role MLBB
+                    </h2>
+                    
+                    <div class="space-y-5">
+                        <!-- Skill 1 -->
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700 font-semibold flex items-center">
+                                    <i class="fas fa-shield-alt mr-2 text-maroon-600"></i>
+                                    Roam
+                                </span>
+                                <span class="text-maroon-700 font-bold">93%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 93%"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Skill 2 -->
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700 font-semibold flex items-center">
+                                    <i class="fas fa-tower-observation mr-2 text-maroon-600"></i>
+                                    EXP Lane
+                                </span>
+                                <span class="text-maroon-700 font-bold">87%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 87%"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Skill 3 -->
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700 font-semibold flex items-center">
+                                    <i class="fas fa-star mr-2 text-maroon-600"></i>
+                                    Gold Lane
+                                </span>
+                                <span class="text-maroon-700 font-bold">67%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 67%"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Skill 4 -->
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700 font-semibold flex items-center">
+                                    <i class="fas fa-hat-wizard mr-2 text-maroon-600"></i>
+                                    Mid Lane
+                                </span>
+                                <span class="text-maroon-700 font-bold">45%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 45%"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Skill 5 -->
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700 font-semibold flex items-center">
+                                    <i class="fas fa-skull-crossbones mr-2 text-maroon-600"></i>
+                                    Jungler
+                                </span>
+                                <span class="text-maroon-700 font-bold">20%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 20%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- MLBB Badge -->
+                    <div class="mt-6 text-center">
+                        <div class="inline-block bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 py-2 rounded-full">
+                            <p class="font-semibold text-sm flex items-center space-x-2">
+                                <i class="fas fa-trophy"></i>
+                                <span>Mobile Legends Player</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Information -->
+                <div class="space-y-4 animate-fadeInUp delay-4">
+                    <h2 class="text-2xl font-bold text-maroon-800 mb-6 flex items-center">
+                        <i class="fas fa-address-card mr-3 text-maroon-600"></i>
+                        Informasi Kontak
+                    </h2>
+                    
+                    <!-- Email -->
+                    <div class="flex items-center space-x-4 p-4 bg-gray-50 rounded-xl hover:bg-maroon-50 transition-colors duration-300 group">
+                        <div class="bg-maroon-700 group-hover:bg-maroon-600 p-3 rounded-lg transition-colors duration-300">
+                            <i class="fas fa-envelope text-white"></i>
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-gray-600 text-sm">Email</p>
+                            <p class="text-gray-800 font-semibold">553241099@student.smktelkom-lpg.sch.id</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Phone -->
+                    <div class="flex items-center space-x-4 p-4 bg-gray-50 rounded-xl hover:bg-maroon-50 transition-colors duration-300 group">
+                        <div class="bg-maroon-700 group-hover:bg-maroon-600 p-3 rounded-lg transition-colors duration-300">
+                            <i class="fas fa-phone text-white"></i>
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-gray-600 text-sm">Nomor Telepon</p>
+                            <p class="text-gray-800 font-semibold">+62 851-8709-2879</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Footer Badge -->
+                <div class="mt-10 text-center">
+                    <div class="inline-block bg-gradient-to-r from-maroon-700 to-maroon-600 text-white px-8 py-3 rounded-full shadow-lg">
+                        <p class="font-semibold flex items-center space-x-2">
+                            <i class="fas fa-laptop-code"></i>
+                            <span>Iyon lang at salamat</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Copyright Footer -->
+        <div class="text-center mt-8 text-white/70 animate-fadeInUp delay-3">
+            <p class="text-sm">© 2026 M.Iqbal Al Ghaits | SMK Telkom Lampung</p>
+        </div>
+    </div>
+</body>
+</html>
